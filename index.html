@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Curriculum Vitae - Pagina di Presentazione">
+    <title>Il Mio Curriculum Vitae</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="container">
+                <h1 class="logo">CV</h1>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">Chi Sono</a></li>
+                    <li><a href="#experience">Esperienza</a></li>
+                    <li><a href="#education">Formazione</a></li>
+                    <li><a href="#skills">Competenze</a></li>
+                    <li><a href="#contact">Contatti</a></li>
+                </ul>
+                <div class="menu-toggle" id="mobile-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="profile-image">
+                <img src="https://via.placeholder.com/200" alt="Foto Profilo">
+            </div>
+            <h1 class="hero-title">Nome Cognome</h1>
+            <p class="hero-subtitle">Professione / Ruolo</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Contattami</a>
+                <a href="cv.pdf" class="btn btn-secondary" download>Scarica CV</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Chi Sono</h2>
+            <div class="about-content">
+                <p>
+                    Inserisci qui una breve descrizione professionale. Parla delle tue passioni, 
+                    della tua esperienza e di ciò che ti rende unico nel tuo campo. 
+                    Questo è il momento di fare una buona prima impressione e di mostrare la tua personalità.
+                </p>
+                <p>
+                    Puoi aggiungere informazioni sui tuoi obiettivi professionali, 
+                    sui progetti a cui hai lavorato e su cosa ti motiva nella tua carriera.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Esperienza Professionale</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Titolo Posizione</h3>
+                        <h4>Nome Azienda</h4>
+                        <span class="timeline-date">Gen 2022 - Presente</span>
+                        <p>Descrizione delle responsabilità e dei risultati ottenuti in questa posizione.</p>
+                        <ul>
+                            <li>Punto chiave 1</li>
+                            <li>Punto chiave 2</li>
+                            <li>Punto chiave 3</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Titolo Posizione Precedente</h3>
+                        <h4>Nome Azienda</h4>
+                        <span class="timeline-date">Mar 2020 - Dic 2021</span>
+                        <p>Descrizione delle responsabilità e dei risultati ottenuti in questa posizione.</p>
+                        <ul>
+                            <li>Punto chiave 1</li>
+                            <li>Punto chiave 2</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Formazione</h2>
+            <div class="education-grid">
+                <div class="education-card">
+                    <div class="education-icon">🎓</div>
+                    <h3>Titolo di Studio</h3>
+                    <h4>Nome Università/Istituto</h4>
+                    <span class="education-date">2016 - 2020</span>
+                    <p>Descrizione del percorso di studi e delle specializzazioni.</p>
+                </div>
+                <div class="education-card">
+                    <div class="education-icon">📚</div>
+                    <h3>Altro Titolo</h3>
+                    <h4>Nome Istituto</h4>
+                    <span class="education-date">2014 - 2016</span>
+                    <p>Descrizione del percorso formativo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Competenze</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Competenze Tecniche</h3>
+                    <div class="skill-item">
+                        <div class="skill-name">HTML/CSS</div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">JavaScript</div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">Python</div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Competenze Trasversali</h3>
+                    <div class="soft-skills">
+                        <span class="skill-tag">Leadership</span>
+                        <span class="skill-tag">Problem Solving</span>
+                        <span class="skill-tag">Teamwork</span>
+                        <span class="skill-tag">Comunicazione</span>
+                        <span class="skill-tag">Gestione del Tempo</span>
+                        <span class="skill-tag">Creatività</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contattami</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <div>
+                            <h4>Email</h4>
+                            <p>tuaemail@example.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📱</span>
+                        <div>
+                            <h4>Telefono</h4>
+                            <p>+39 123 456 7890</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <h4>Località</h4>
+                            <p>Città, Italia</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn">LinkedIn</a>
+                        <a href="https://github.com" target="_blank" aria-label="GitHub">GitHub</a>
+                        <a href="https://twitter.com" target="_blank" aria-label="Twitter">Twitter</a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" name="name" placeholder="Nome" required>
+                    <input type="email" name="email" placeholder="Email" required>
+                    <textarea name="message" placeholder="Messaggio" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Invia Messaggio</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Nome Cognome. Tutti i diritti riservati.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
